@@ -1,0 +1,6 @@
+@net_core_web_react_typescript.Server_HostAddress = http://localhost:5245
+
+GET {{net_core_web_react_typescript.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

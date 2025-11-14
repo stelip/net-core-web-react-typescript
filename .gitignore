@@ -1,0 +1,18 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/WebApiWeatherSample/.vs/WebApiWeatherSample
+/WebApiWeatherSample/WebApiWeatherSample/obj
+/WebApiWeatherSample/WebApiWeatherSample/bin/Debug/net8.0
+*.user
+/net-core-web-react-typescript.client/obj/Debug
+/net-core-web-react-typescript.Server/bin/Debug/net8.0
+/net-core-web-react-typescript.Server/Log
+/net-core-web-react-typescript.Server/obj
+/WeatherApi/IWeather/bin/Debug/net8.0
+/WeatherApi/IWeather/obj
+/WeatherApi/WeatherEmulatorApi/bin/Debug/net8.0
+/WeatherApi/WeatherEmulatorApi/obj
+/WeatherApi/WeatherOpenMeteoApi/bin/Debug/net8.0
+/WeatherApi/WeatherOpenMeteoApi/obj
